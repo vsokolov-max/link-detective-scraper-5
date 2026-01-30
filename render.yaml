@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: linkdetective-scraper
+    env: docker
+    region: oregon
+    plan: starter
+    dockerfilePath: ./Dockerfile
